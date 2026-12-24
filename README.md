@@ -29,6 +29,10 @@
 </p>
 
 <p align="center">
+  <a href="https://discord.gg/4jWhecrNgd"><b>Join Senpai's Clubroom on Discord</b></a>: help, news and chat about every iCosiSenpai project.
+</p>
+
+<p align="center">
   <a href="#-highlights">Highlights</a> ·
   <a href="#-screenshots">Screenshots</a> ·
   <a href="#-quick-start">Quick start</a> ·
